@@ -140,7 +140,7 @@
     "y": 40.7,
     "w": 19.1,
     "h": 19.1,
-    "icon": "./images/icon.png"
+    "icon": "./images/miner.png"
   },
   {
     "day": 14,
@@ -151,7 +151,7 @@
     "y": 40.7,
     "w": 19.1,
     "h": 19.1,
-    "icon": "./images/icon.png"
+    "icon": "./images/frogger.png"
   },
   {
     "day": 15,
@@ -211,67 +211,67 @@
   {
     "day": 20,
     "title": "Day 20",
-    "message": "Warm hearth.",
-    "url": "https://example.com/day20",
+    "message": "Scramble! Not the egg, the classic side scrolling shooter!.",
+    "url": "https://scramble.otherstuff.ai/",
     "x": 78.7,
     "y": 59.8,
     "w": 19.1,
     "h": 19.1,
-    "icon": "./images/icon.png"
+    "icon": "./images/scramble.png"
   },
   {
     "day": 21,
     "title": "Day 21",
-    "message": "Evergreen energy.",
-    "url": "https://example.com/day21",
+    "message": "The day thebull began his run.",
+    "url": "https://bullrun.otherstuff.ai/",
     "x": 2.3,
     "y": 79,
     "w": 19.1,
     "h": 19.1,
-    "icon": "./images/icon.png"
+    "icon": "./images/bullrun.png"
   },
   {
     "day": 22,
     "title": "Day 22",
-    "message": "Starry night.",
-    "url": "https://example.com/day22",
+    "message": "Cheeky little Candy Crush game ;)!.",
+    "url": "https://crush.otherstuff.ai/",
     "x": 21.4,
     "y": 79,
     "w": 19.1,
     "h": 19.1,
-    "icon": "./images/icon.png"
+    "icon": "./images/crush.png"
   },
   {
     "day": 23,
     "title": "Day 23",
-    "message": "Almost there!",
-    "url": "https://example.com/day23",
+    "message": "Another classic, get the lemmings home!.",
+    "url": "https://lemmings.otherstuff.ai/",
     "x": 40.5,
     "y": 79,
     "w": 19.1,
     "h": 19.1,
-    "icon": "./images/icon.png"
+    "icon": "./images/lemmings.png"
   },
   {
     "day": 24,
     "title": "Day 24",
-    "message": "Christmas Eve magic.",
-    "url": "https://example.com/day24",
+    "message": "Side scrolling beat em up! Dragon Brawl!",
+    "url": "https://dragon.otherstuff.ai/",
     "x": 59.6,
     "y": 79,
     "w": 19.1,
     "h": 19.1,
-    "icon": "./images/icon.png"
+    "icon": "./images/dragon.png"
   },
   {
     "day": 25,
     "title": "Day 25",
-    "message": "Merry Christmas!",
-    "url": "https://example.com/day25",
+    "message": "Merry Christmas! Treat yourself to a game of Chess-tr!",
+    "url": "https://chesstr.otherstuff.ai",
     "x": 78.7,
     "y": 79,
     "w": 19.1,
     "h": 19.1,
-    "icon": "./images/icon.png"
+    "icon": "./images/chesstr.png"
   }
 ]
